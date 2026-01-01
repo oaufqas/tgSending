@@ -1,0 +1,13 @@
+node_modules/
+dist/
+video/
+npm-debug.log*
+
+structure.txt
+.env
+
+logs
+*.log
+*.txt
+package-lock.json
+jspm_packages/
